@@ -9,7 +9,7 @@ enough for a stronger release process.
 The authoritative toolchain is the one used by `.github/workflows/ci.yml`.
 Current CI validates:
 
-- Odin `dev-2026-09`
+- Odin `dev-2026-12`
 - OLS `odinfmt` from OLS `dev-2026-08`
 - Godot `4.7-stable`
 - Godot `float_64` extension API shape, surfaced through `GodotReal`
