@@ -5,7 +5,7 @@ by merged roadmap slices and should call out compatibility-sensitive changes.
 
 ## Unreleased
 
-- Current validated toolchain: Odin `dev-2026-09`, OLS `odinfmt` from OLS
+- Current validated toolchain: Odin `dev-2026-12`, OLS `odinfmt` from OLS
   `dev-2026-08`, and Godot `4.7-stable` with the `float_64` API shape.
 - Release and compatibility policy documented in `docs/VERSIONING.md`.
 - Added selected generated `PathFollow2D` and `VisibleOnScreenNotifier2D` APIs

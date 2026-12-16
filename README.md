@@ -13,7 +13,7 @@ via the *GDExtension* C API.
 
 ## Requirements
 
-- Odin compiler on `PATH` (currently validated with `dev-2026-09`).
+- Odin compiler on `PATH` (currently validated with `dev-2026-12`).
 - OLS `odinfmt` on `PATH` (currently validated from OLS `dev-2026-08`; the
   Makefile expects the `odinfmt -w -path:...` CLI).
 - Godot **4.7** on `PATH`.
